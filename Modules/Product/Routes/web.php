@@ -13,5 +13,12 @@ Route::group(['middleware' => 'auth'], function () {
     Route::resource('products', 'ProductController');
     //Product Category
     Route::resource('product-categories', 'CategoriesController')->except('create', 'show');
+
+    Route::get('/scan', function () {
+        return view('scan');
+    })->name('scan');
+
+    Route::post('/scan-barcode', [ScanController::class, 'handle'])
+        ->name('scan.barcode');
 });
 

@@ -99,7 +99,7 @@
                         </div>
                     </div>
                 @endif
-                <div class="card">
+                {{-- <div class="card">
                     <div class="card-header bg-primary text-white">
                         <h5 class="mb-0">Mail Settings</h5>
                     </div>
@@ -175,7 +175,7 @@
                             </div>
                         </form>
                     </div>
-                </div>
+                </div> --}}
             </div>
         </div>
     </div>

@@ -22,10 +22,13 @@ if (!function_exists('format_currency')) {
         $decimal_separator = $settings->currency->decimal_separator;
         $thousand_separator = $settings->currency->thousand_separator;
 
+        // Ambil decimals — fallback: IDR = 0, lainnya = 2
+        $decimals = $settings->currency->decimals ?? ($settings->currency->code == 'IDR' ? 0 : 2);
+
         if ($position == 'prefix') {
-            $formatted_value = $symbol . number_format((float) $value, 2, $decimal_separator, $thousand_separator);
+            $formatted_value = $symbol . number_format((float) $value, $decimals, $decimal_separator, $thousand_separator);
         } else {
-            $formatted_value = number_format((float) $value, 2, $decimal_separator, $thousand_separator) . $symbol;
+            $formatted_value = number_format((float) $value, $decimals, $decimal_separator, $thousand_separator) . $symbol;
         }
 
         return $formatted_value;

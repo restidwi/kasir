@@ -19,6 +19,7 @@
                     @include('utils.alerts')
                     <div class="form-group">
                         <button class="btn btn-primary">Create Product <i class="bi bi-check"></i></button>
+                        <button class="btn btn-primary"> Scan Barcode <i class="bi bi-upc-scan"></i></button>
                     </div>
                 </div>
                 <div class="col-lg-12">
@@ -222,11 +223,13 @@
                 prefix:'{{ settings()->currency->symbol }}',
                 thousands:'{{ settings()->currency->thousand_separator }}',
                 decimal:'{{ settings()->currency->decimal_separator }}',
+                precision: 0
             });
             $('#product_price').maskMoney({
                 prefix:'{{ settings()->currency->symbol }}',
                 thousands:'{{ settings()->currency->thousand_separator }}',
                 decimal:'{{ settings()->currency->decimal_separator }}',
+                precision: 0
             });
 
             $('#product-form').submit(function () {

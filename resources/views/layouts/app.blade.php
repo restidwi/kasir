@@ -7,7 +7,7 @@
     <meta content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no' name='viewport'>
 
     <!-- Favicon -->
-    <link rel="icon" href="{{ asset('images/favicon.png') }}">
+    <link rel="icon" href="{{ asset('images/Logo2.png') }}">
 
     @include('includes.main-css')
 </head>
@@ -33,5 +33,7 @@
     </div>
 
     @include('includes.main-js')
+
+    <script src="https://unpkg.com/html5-qrcode"></script>
 </body>
 </html>
